@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use GEOORÇAMENTO in research, please cite this software."
+title: "GEOORÇAMENTO"
+type: software
+authors:
+  - family-names: Ayoubi
+    given-names: Souhayl
+version: 2.3.14
+license: GPL-2.0-only
+repository-code: https://github.com/souayou/GEOORCAMENTO

@@ -1,0 +1,20 @@
+[general]
+name=GEOORÇAMENTO
+qgisMinimumVersion=3.28
+description=Preliminary analysis and cost estimation for rural land surveying and georeferencing projects.
+about=GEOORCAMENTO is a QGIS plugin for surveying, cartography and geospatial professionals. It provides preliminary geometry and geodetic analysis, mapped accessibility and logistics, terrain and environmental context, checks against local INCRA/SIGEF/SNCI layers, technical reports, descriptive boundary documents, A4 maps and cost-estimation spreadsheets. Results depend on input data quality and external service availability. Estimates do not replace field surveys, legal review, professional responsibility or official SIGEF certification. XLSX export requires openpyxl. Online queries use requests when available; matplotlib, PyMuPDF, pypdf and PyPDF2 are optional. The plugin does not request or store passwords, API keys or authentication tokens.
+
+Contato: Instagram @Geoayoubi | LinkedIn: https://www.linkedin.com/in/souhayl-ayoubi-04a4971a5/
+version=2.3.15
+author=Souhayl Ayoubi
+email=geoayoubi@gmail.com
+category=Vector
+icon=icons/icon.png
+experimental=True
+license=GPL-2.0-only
+hasProcessingProvider=False
+homepage=https://github.com/souayou/GEOORCAMENTO
+repository=https://github.com/souayou/GEOORCAMENTO
+tracker=https://github.com/souayou/GEOORCAMENTO/issues
+tags=georreferenciamento,agrimensura,rural,cartografia,orçamento,geoprocessamento
+changelog=2.3.15 - Correção da emissão do memorial, revisão dos gráficos financeiros e simplificação editorial do relatório; 2.3.13 - Ajustes na paginação do memorial e do relatório técnico; melhoria do painel gráfico financeiro. Versão inicial destinada a auxiliar profissionais da área na elaboração rápida de orçamentos preliminares.
